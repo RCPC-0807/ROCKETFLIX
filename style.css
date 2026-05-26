@@ -1,0 +1,134 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #111;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+.navbar {
+  position: fixed;
+  width: 100%;
+  padding: 20px;
+  background: rgba(0,0,0,0.8);
+  z-index: 10;
+}
+
+.hero {
+  height: 60vh;
+  background-image: url('https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?q=80&w=1600&auto=format&fit=crop');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: end;
+}
+
+.overlay {
+  padding: 40px;
+  background: linear-gradient(transparent, rgba(0,0,0,0.9));
+  width: 100%;
+}
+
+.overlay h2 {
+  font-size: 48px;
+  margin-bottom: 10px;
+}
+
+main {
+  padding: 20px;
+}
+
+.section-title {
+  margin-bottom: 15px;
+}
+
+.video-row {
+  display: flex;
+  gap: 15px;
+  overflow-x: auto;
+}
+
+.card {
+  min-width: 280px;
+  background: #1b1b1b;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: transform 0.2s;
+  cursor: pointer;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+}
+
+.card-content {
+  padding: 12px;
+}
+
+.card-content h3 {
+  margin-bottom: 8px;
+  font-size: 18px;
+}
+
+.platform {
+  color: #aaa;
+  font-size: 14px;
+}
+
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.9);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hidden {
+  display: none;
+}
+
+.modal-content {
+  width: 90%;
+  max-width: 900px;
+  position: relative;
+}
+
+.modal-content iframe {
+  width: 100%;
+  height: 500px;
+  border: none;
+}
+
+.close {
+  position: absolute;
+  right: 0;
+  top: -40px;
+  font-size: 40px;
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .overlay h2 {
+    font-size: 32px;
+  }
+
+  .card {
+    min-width: 220px;
+  }
+
+  .modal-content iframe {
+    height: 250px;
+  }
+}

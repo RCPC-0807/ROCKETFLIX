@@ -1,0 +1,39 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ROCKETFLIX</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+  <h1>ROCKETFLIX</h1>
+</header>
+
+<section class="hero">
+  <div class="overlay">
+    <h2>추천 영상</h2>
+    <p>유튜브와 외부 플랫폼 영상을 정리하는 넷플릭스 스타일 사이트</p>
+  </div>
+</section>
+
+<main>
+  <section>
+    <h2 class="section-title">VIDEOS</h2>
+    <div id="videoRow" class="video-row"></div>
+  </section>
+</main>
+
+<div id="modal" class="modal hidden">
+  <div class="modal-content">
+    <span id="closeBtn" class="close">&times;</span>
+    <iframe id="player" src="" allowfullscreen></iframe>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
